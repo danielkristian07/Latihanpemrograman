@@ -1,0 +1,315 @@
+/* ================= GENERAL ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+}
+
+
+/* ================= NAVBAR ================= */
+
+header {
+    height: 62px;
+    background-color: #ffe5c6;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 22px 0 36px;
+
+    border: 1px solid #e5b66c;
+}
+
+.logo {
+    width: 46px;
+    height: 46px;
+
+    border: 1px solid #222;
+    border-radius: 50%;
+
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    color: #222;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 157px;
+
+    background-color: #d9e7fa;
+
+    border-left: 1px solid #8eb3e0;
+    border-right: 1px solid #8eb3e0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero p {
+    font-size: 11px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.section-button {
+    width: 80px;
+    height: 42px;
+
+    background-color: white;
+
+    border: 1px solid #222;
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 10px;
+}
+
+.section-button:hover {
+    background-color: #eeeeee;
+}
+
+
+/* ================= SERVICES ================= */
+
+.services {
+    min-height: 173px;
+
+    background-color: #fff3cf;
+
+    border: 1px solid #e1c987;
+
+    text-align: center;
+
+    padding-top: 17px;
+}
+
+.service-container {
+    display: flex;
+
+    justify-content: space-between;
+
+    max-width: 330px;
+
+    margin: 20px auto 0;
+
+    text-align: left;
+}
+
+.service {
+    width: 90px;
+}
+
+.service h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.service p {
+    font-size: 9px;
+    line-height: 1.25;
+
+    margin: 0;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+    min-height: 210px;
+
+    background-color: #e3d6eb;
+
+    border: 1px solid #bca8c9;
+
+    text-align: center;
+
+    padding-top: 22px;
+}
+
+.about-description {
+    font-size: 9px;
+
+    margin: 12px auto 20px;
+
+    max-width: 310px;
+}
+
+.about-container {
+    display: flex;
+
+    justify-content: space-between;
+
+    max-width: 310px;
+
+    margin: auto;
+
+    text-align: left;
+}
+
+.about-text {
+    width: 130px;
+}
+
+.about-text h2,
+.performance h2 {
+    margin: 0 0 10px;
+
+    font-size: 18px;
+}
+
+.about-text p {
+    font-size: 9px;
+    line-height: 1.3;
+
+    margin: 0;
+}
+
+.performance {
+    width: 130px;
+}
+
+.wave {
+    width: 130px;
+    height: 70px;
+
+    margin-top: 5px;
+}
+
+.wave svg {
+    width: 120%;
+    height: 90%;
+}
+
+.wave path {
+    fill: white;
+    stroke: #222;
+    stroke-width: 1;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact {
+    min-height: 180px;
+
+    background-color: #d9ecd5;
+
+    border: 1px solid #a8c49f;
+
+    padding-top: 15px;
+
+    text-align: center;
+}
+
+.contact form {
+    max-width: 338px;
+
+    margin: 7px auto 0;
+
+    text-align: left;
+}
+
+.input-row {
+    display: flex;
+
+    gap: 20px;
+
+    margin-bottom: 15px;
+}
+
+.input-row input {
+    width: 50%;
+    height: 16px;
+
+    border: 1px solid #555;
+    border-radius: 3px;
+
+    background-color: white;
+}
+
+textarea {
+    width: 100%;
+    height: 53px;
+
+    resize: none;
+
+    border: 1px solid #555;
+    border-radius: 8px;
+
+    background-color: white;
+
+    display: block;
+
+    margin-bottom: 6px;
+}
+
+.submit-button {
+    width: 84px;
+    height: 16px;
+
+    border: none;
+    border-radius: 2px;
+
+    background-color: #0866df;
+    color: white;
+
+    font-size: 9px;
+
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #0755b8;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    height: 38px;
+
+    background-color: #ffe5c6;
+
+    border: 1px solid #e5b66c;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 10px;
+}
