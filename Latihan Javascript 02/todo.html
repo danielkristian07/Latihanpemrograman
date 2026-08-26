@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Latihan Javascript 02</title>
+
+</head>
+
+<body>
+
+    <h2>To-Do List</h2>
+
+    <!-- Input untuk menulis tugas -->
+    <input type="text" id="inputTugas" placeholder="Tulis tugas...">
+
+    <!-- Tombol untuk menambahkan tugas -->
+    <button onclick="tambahTugas()">Tambah</button>
+
+    <!-- Tempat daftar tugas ditampilkan -->
+    <ul id="daftarTugas"></ul>
+
+
+    <script>
+
+        // Fungsi untuk menambahkan tugas
+        function tambahTugas() {
+
+            // Mengambil isi input
+            let input = document.getElementById("inputTugas");
+            let tugas = input.value;
+
+            // Mengecek apakah input kosong
+            if (tugas === "") {
+                alert("Tugas belum diisi!");
+                return;
+            }
+
+            // Membuat elemen <li> baru
+            let item = document.createElement("li");
+
+            // Memasukkan teks tugas
+            item.textContent = tugas;
+
+            // Menampilkan tugas ke dalam daftar
+            let daftar = document.getElementById("daftarTugas");
+            daftar.appendChild(item);
+
+            // Mengosongkan input
+            input.value = "";
+        }
+
+    </script>
+
+</body>
+
+</html>
