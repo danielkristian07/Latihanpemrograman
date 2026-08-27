@@ -19,15 +19,13 @@
 
     <script>
 
-        // Variabel untuk menyimpan waktu dan timer
         let detik = 0;
         let timer = null;
 
 
-        // Memulai stopwatch
         function start() {
 
-            // Mencegah timer berjalan lebih dari satu
+       
             if (timer === null) {
 
                 timer = setInterval(function () {
@@ -42,7 +40,6 @@
         }
 
 
-        // Menghentikan stopwatch
         function stop() {
 
             clearInterval(timer);
@@ -51,7 +48,6 @@
         }
 
 
-        // Mengembalikan stopwatch ke 0
         function reset() {
 
             clearInterval(timer);
